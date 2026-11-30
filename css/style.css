@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+body {
+  font-family: "Cairo", sans-serif;
+  background: #f4f7fb;
+  color: #1f2937;
+}
+.card {
+  border: 0;
+  border-radius: 16px;
+}
+.student-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.student-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #fff;
+}
+.form-control {
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.btn {
+  border-radius: 10px;
+  padding: 10px 18px;
+}
